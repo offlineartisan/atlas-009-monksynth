@@ -1,10 +1,16 @@
 # atlas-009-monksynth
 
-FOF chanting vocal synth inspired by Delay Lama
+**Stone chant** · Shape a chant with formant grains and flutter.
+
+![Atlas 009 Stone chant CLAP editor with Vowel, Flutter, Chest and Echo controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [JonET/monksynth](https://github.com/JonET/monksynth) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — FOF chanting vocal synth inspired by Delay Lama
 
 ## Download (Linux & macOS CLAP)
 
